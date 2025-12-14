@@ -1,17 +1,31 @@
-# E-commerce API (Capstone Project)
+# E-commerce REST API
 
-## 📌 Project Overview
-This backend project implements an e-commerce system with Products, Cart, Orders, and Users.
+## Description
+Backend API for an online store built with Django REST Framework.
 
-## 🔥 Features Implemented (Week 3)
-- Django + DRF project setup
-- ERD converted to models
-- CRUD API for Product & CartItem
-- Database migrations completed
+## Features
+- JWT Authentication
+- Product Management
+- Cart System
+- Order Processing
+- Role-based access
 
-## 🚀 Next Week Goals
-- Add user authentication (JWT)
-- Order placement & OrderItem creation logic
-- Stock update system
+## Tech Stack
+- Django
+- Django REST Framework
+- JWT
+- SQLite
 
-## ▶ Run the Project
+## Setup
+1. Create virtual environment
+2. Install requirements
+3. Run migrations
+4. Start server
+
+## API Endpoints
+(auth, products, cart, orders)
+
+## Future Improvements
+- Payment integration
+- Frontend (React)
+- Deployment
